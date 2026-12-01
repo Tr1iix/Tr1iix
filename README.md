@@ -19,7 +19,7 @@ Currently building **Altrix Software**, exploring **Java & AI**, and looking for
 
 ---
 
-### ⚙️ Stack &amp; Tools
+### Stack &amp; Tools
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,py,c,cs,js,html,css,nodejs,flask,postgres,mysql,redis,prisma,cloudflare,git,github,linux,vscode,figma,godot,unity&perline=11" />
@@ -35,22 +35,6 @@ Currently building **Altrix Software**, exploring **Java & AI**, and looking for
   <img src="https://img.shields.io/badge/UML-161B22?style=for-the-badge&logo=uml&logoColor=FBBF24" />
   <img src="https://img.shields.io/badge/SQL_/_NOSQL-161B22?style=for-the-badge&logo=postgresql&logoColor=A78BFA" />
 </div>
-
-### Signals &amp; Links
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/nicoli-costa-90b544373/">
-    <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
-  </a>
-  <a href="https://www.instagram.com/nic.c0sta/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-161B22?style=for-the-badge&logo=instagram&logoColor=FF4D79" />
-  </a>
-  <a href="mailto:nicoli.costa1612@gmail.com">
-    <img src="https://img.shields.io/badge/GMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=E2E8F0" />
-  </a>
-</div>
-
-<br/>
 
 <div align="center">
   <sub><code>&gt;_ late-night builds &bull; dark mode only &bull; São Paulo, BR</code></sub>
