@@ -1,7 +1,7 @@
 <div align="center">
-  <h1>Hi, I'm Nicoli 🦇</h1>
+  <h1>Hi, I'm Nicoli </h1>
   <p>
-    I'm a Systems Analysis and Development student at <strong>PUCRS</strong>, passionate about building clean, well-structured software from database modeling to dark-themed user interfaces. Lately, I've been focused on full-stack web development, cloud/edge computing with Cloudflare, and crafting projects like <strong>Burrow</strong> and <strong>Altrix Software</strong>.
+    I'm a Systems Analysis and Development student at <strong>PUCRS</strong>, passionate about building clean, well-structured software from database modeling to dark-themed user interfaces. Lately, I've been focused on full-stack web development, cloud/edge computing with Cloudflare, and crafting projects.
   </p>
 
   <a href="https://github.com/Tr1iix">
