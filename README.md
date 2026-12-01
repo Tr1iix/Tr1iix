@@ -43,11 +43,3 @@
   <img src="https://img.shields.io/badge/UML-FABD14?style=for-the-badge&logo=uml&logoColor=black" />
   <img src="https://img.shields.io/badge/SQL_/_NOSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </div>
-
----
-
-### 📈 Contribution Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tr1iix&theme=tokyo-night&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="Contribution Graph" />
-</div>
